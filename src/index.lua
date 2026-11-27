@@ -1,0 +1,2 @@
+-- trace-lint — minimal Lua helper module
+-- Author: @shadow-zero3
